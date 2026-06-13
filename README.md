@@ -8,6 +8,12 @@ the [1MB Club](https://1mb.club), and the no-CSS club.
 ## Quick start
 
 ```
+go install github.com/connect-kai/pre@latest   # install the `pre` binary
+```
+
+Or just run the single file from a clone:
+
+```
 go run render.go                      # build ./ into ./_site
 go run render.go -watch -serve :8000  # dev: rebuild on save + serve
 ```
